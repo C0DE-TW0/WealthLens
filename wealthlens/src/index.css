@@ -1,0 +1,41 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #0d0f14;
+  --card: #151821;
+  --el: #1c1f2e;
+  --acc: #6c5ce7;
+  --acc-light: #a29bfe;
+  --green: #00b894;
+  --amber: #fdcb6e;
+  --muted: #8892a4;
+  --credit: #55efc4;
+  --debit: #ff7675;
+  --border: rgba(255, 255, 255, 0.07);
+  --white: #ffffff;
+  --sidebar-w: 240px;
+  --sidebar-collapsed-w: 60px;
+}
+
+html, body, #root {
+  height: 100%;
+  background: var(--bg);
+  color: var(--white);
+}
+
+body {
+  font-family: 'DM Sans', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--el); border-radius: 4px; }
+
+.mono { font-family: 'DM Mono', 'Courier New', monospace; }
+
+button { font-family: 'DM Sans', system-ui, sans-serif; }
